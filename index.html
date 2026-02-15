@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thank You, Manaswi 💐</title>
+    <link rel="icon" href="images/logo192.png" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Floating petals canvas -->
+    <canvas id="petals-canvas"></canvas>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <p class="hero-pre-title">A Digital Bouquet For</p>
+            <h1 class="hero-title">Manaswi</h1>
+            <div class="hero-divider">
+                <span class="flower-icon">🌸</span>
+                <span class="divider-line"></span>
+                <span class="flower-icon">🌺</span>
+                <span class="divider-line"></span>
+                <span class="flower-icon">🌸</span>
+            </div>
+            <p class="hero-subtitle">Thank you for that beautiful bouquet, little sis.<br>Here's one right back at you — with all my love.</p>
+            <a href="#gallery" class="scroll-btn">
+                <span>Scroll Down</span>
+                <div class="scroll-arrow">&#8595;</div>
+            </a>
+        </div>
+    </section>
+
+    <!-- ===== GALLERY / PHOTO CARDS ===== -->
+    <section class="gallery" id="gallery">
+        <div class="section-header">
+            <h2 class="section-title">Moments That Matter</h2>
+         </div>
+
+        <div class="cards-container">
+
+            <!-- Card 1 -->
+            <div class="photo-card reveal" data-direction="left">
+                <div class="card-image-wrapper">
+                    <div class="card-image-placeholder">
+                        <!-- REPLACE src with your first photo -->
+                        <img src="images/IMG-20251011-WA0006.jpg.jpeg" alt="Manaswi Photo 1">
+                    </div>
+                    <div class="card-bloom bloom-1"></div>
+                </div>
+                <div class="card-content">
+                    <span class="card-number">01</span>
+                    <h3 class="card-title">My Sunshine</h3>
+                    <p class="card-message">
+                        You light up every room you walk into, Manaswi. Your laughter is the soundtrack of our family's happiest moments. Thank you for being the spark that keeps us all going. 🌻
+                    </p>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="photo-card reveal" data-direction="right">
+                <div class="card-image-wrapper">
+                    <div class="card-image-placeholder">
+                        <!-- REPLACE src with your second photo -->
+                        <img src="images/IMG_20250427_203236.jpg.jpeg" alt="Manaswi Photo 2">
+                    </div>
+                    <div class="card-bloom bloom-2"></div>
+                </div>
+                <div class="card-content">
+                    <span class="card-number">02</span>
+                    <h3 class="card-title">My Partner in Crime</h3>
+                    <p class="card-message">
+                        From our silly inside jokes to the late-night conversations nobody else would understand — you're not just my sister, you're my best friend. Thank you for every crazy memory. 💜
+                    </p>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="photo-card reveal" data-direction="left">
+                <div class="card-image-wrapper">
+                    <div class="card-image-placeholder">
+                        <!-- REPLACE src with your third photo -->
+                        <img src="images/IMG-20251011-WA0005.jpg.jpeg" alt="Manaswi Photo 3">
+                    </div>
+                    <div class="card-bloom bloom-3"></div>
+                </div>
+                <div class="card-content">
+                    <span class="card-number">03</span>
+                    <h3 class="card-title">My Inspiration</h3>
+                    <p class="card-message">
+                        You may be the little sister, but your courage and kindness make me look up to you every single day. The world is lucky to have you — and I'm luckiest of all. 🌟
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===== FINAL MESSAGE ===== -->
+    <section class="finale" id="finale">
+        <div class="finale-bouquet">
+            <span>💐</span>
+        </div>
+        <div class="finale-content reveal" data-direction="up">
+            <h2 class="finale-title">Thank You, Manaswi</h2>
+            <p class="finale-message">
+                For the digital bouquet, for every smile you've given me,<br>
+                and for being the most amazing little sister anyone could ask for.<br><br>
+                <strong>I love you to the moon and back. 🌙</strong>
+            </p>
+            <div class="finale-signature">
+                <span class="signature-dash">—</span> Your Big Bro
+            </div>
+        </div>
+        <div class="floating-emojis">
+            <span class="float-emoji" style="--delay: 0s; --x: 10%;">🌷</span>
+            <span class="float-emoji" style="--delay: 1.5s; --x: 25%;">🌹</span>
+            <span class="float-emoji" style="--delay: 0.8s; --x: 40%;">🌻</span>
+            <span class="float-emoji" style="--delay: 2.2s; --x: 55%;">🌺</span>
+            <span class="float-emoji" style="--delay: 0.3s; --x: 70%;">🌸</span>
+            <span class="float-emoji" style="--delay: 1.8s; --x: 85%;">💮</span>
+            <span class="float-emoji" style="--delay: 2.8s; --x: 15%;">🪻</span>
+            <span class="float-emoji" style="--delay: 3.2s; --x: 90%;">🌼</span>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>Made with ❤️ for the best little sister in the world</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
